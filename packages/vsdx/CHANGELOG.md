@@ -1,5 +1,12 @@
 # @betteroffice/vsdx
 
+## 0.3.1
+
+### Patch Changes
+
+- f4c3172: Dashed Visio lines now draw as dashes on screen and in browser PNG exports. The dash length follows the line width, as in native PNG exports; it was clamped to three inches, so dashes looked solid.
+- 04913f8: A WOFF2 font face passed to `openDiagram` or `registerFont` now fails with `unsupported font face codec: woff2` instead of a generic font parse error.
+
 ## 0.3.0
 
 ### Minor Changes
